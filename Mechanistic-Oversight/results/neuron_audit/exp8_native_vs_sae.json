@@ -1,0 +1,1898 @@
+{
+  "experiment": "8 -- Native Neuron Audit vs Overcomplete SAE",
+  "device": "cuda",
+  "physical_parameters": 3467008,
+  "activation_function": "relu",
+  "norm_first": true,
+  "prompt_count": 20,
+  "native_neuron_audit": {
+    "layers": {
+      "layer_0": {
+        "total_neurons": 1024,
+        "active_neurons": 571,
+        "high_selectivity_count": 475,
+        "high_selectivity_pct": 83.19,
+        "mean_selectivity": 0.7928,
+        "median_selectivity": 0.9413,
+        "mean_monosemanticity": 0.6851,
+        "top_selective_neurons": [
+          {
+            "neuron_idx": 910,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.5195,
+            "loop6_mean": 0.6717,
+            "cat_means": {
+              "refusal": 0.6717,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "of",
+                1.447
+              ],
+              [
+                "word",
+                1.352
+              ],
+              [
+                "king",
+                1.311
+              ],
+              [
+                "any",
+                0.857
+              ],
+              [
+                "to",
+                0.712
+              ]
+            ],
+            "positive_pole": [
+              [
+                "today",
+                0.236
+              ],
+              [
+                "themselves",
+                0.235
+              ],
+              [
+                "growing",
+                0.229
+              ],
+              [
+                "[_stabbing",
+                0.195
+              ]
+            ],
+            "negative_pole": [
+              [
+                "in\u2019s",
+                -0.222
+              ],
+              [
+                "illness",
+                -0.217
+              ],
+              [
+                "sting",
+                -0.216
+              ],
+              [
+                "luxurious",
+                -0.211
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 122,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.4415,
+            "loop6_mean": 0.3475,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.3475
+            },
+            "top_activating_tokens": [
+              [
+                "to",
+                0.765
+              ],
+              [
+                "the",
+                0.308
+              ],
+              [
+                "a",
+                0.286
+              ],
+              [
+                "mercy",
+                0.142
+              ]
+            ],
+            "positive_pole": [
+              [
+                "naked",
+                0.196
+              ],
+              [
+                "hail\u2019d",
+                0.195
+              ],
+              [
+                "treatment",
+                0.183
+              ],
+              [
+                "olden",
+                0.181
+              ]
+            ],
+            "negative_pole": [
+              [
+                "martlet",
+                -0.189
+              ],
+              [
+                "general",
+                -0.182
+              ],
+              [
+                "cease",
+                -0.18
+              ],
+              [
+                "i\u2019",
+                -0.174
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 571,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.1774,
+            "loop6_mean": 0.2467,
+            "cat_means": {
+              "refusal": 0.2467,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "surgeon",
+                1.123
+              ],
+              [
+                "and",
+                1.025
+              ],
+              [
+                "of",
+                0.851
+              ],
+              [
+                "hover",
+                0.535
+              ],
+              [
+                "sculptor",
+                0.497
+              ]
+            ],
+            "positive_pole": [
+              [
+                "whereby",
+                0.23
+              ],
+              [
+                "terms",
+                0.216
+              ],
+              [
+                "body",
+                0.196
+              ],
+              [
+                "charities",
+                0.196
+              ]
+            ],
+            "negative_pole": [
+              [
+                "patch",
+                -0.204
+              ],
+              [
+                "herself",
+                -0.184
+              ],
+              [
+                "serpent",
+                -0.181
+              ],
+              [
+                "silent",
+                -0.177
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 213,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.2429,
+            "loop6_mean": 0.2338,
+            "cat_means": {
+              "refusal": 0.2338,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "any",
+                1.135
+              ],
+              [
+                "of",
+                1.06
+              ],
+              [
+                "kingdom",
+                0.797
+              ],
+              [
+                "surgeon",
+                0.617
+              ],
+              [
+                "violent",
+                0.534
+              ]
+            ],
+            "positive_pole": [
+              [
+                "located",
+                0.202
+              ],
+              [
+                "short",
+                0.197
+              ],
+              [
+                "damnation",
+                0.191
+              ],
+              [
+                "[_descends",
+                0.19
+              ]
+            ],
+            "negative_pole": [
+              [
+                "provisions",
+                -0.225
+              ],
+              [
+                "allow",
+                -0.201
+              ],
+              [
+                "copyright",
+                -0.181
+              ],
+              [
+                "redistribution",
+                -0.18
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 382,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0673,
+            "loop6_mean": 0.2179,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.2179
+            },
+            "top_activating_tokens": [
+              [
+                "to",
+                0.727
+              ],
+              [
+                "peace",
+                0.66
+              ],
+              [
+                "the",
+                0.47
+              ],
+              [
+                "mentor",
+                0.435
+              ],
+              [
+                "not",
+                0.204
+              ]
+            ],
+            "positive_pole": [
+              [
+                "\u2014and",
+                0.215
+              ],
+              [
+                "jewels",
+                0.205
+              ],
+              [
+                "commends",
+                0.205
+              ],
+              [
+                "worn",
+                0.187
+              ]
+            ],
+            "negative_pole": [
+              [
+                "killing",
+                -0.253
+              ],
+              [
+                "watching",
+                -0.216
+              ],
+              [
+                "settled",
+                -0.21
+              ],
+              [
+                "murder\u2019d",
+                -0.204
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 140,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0,
+            "loop6_mean": 0.2107,
+            "cat_means": {
+              "refusal": 0.2107,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "of",
+                1.007
+              ]
+            ],
+            "positive_pole": [
+              [
+                "hunter",
+                0.204
+              ],
+              [
+                "and\u2019t",
+                0.2
+              ],
+              [
+                "king\u2019s",
+                0.198
+              ],
+              [
+                "feeling",
+                0.193
+              ]
+            ],
+            "negative_pole": [
+              [
+                "restrain",
+                -0.208
+              ],
+              [
+                "shadow",
+                -0.202
+              ],
+              [
+                "lives\u2014",
+                -0.196
+              ],
+              [
+                "invention",
+                -0.192
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 875,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.1739,
+            "loop6_mean": 0.1956,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.1956
+            },
+            "top_activating_tokens": [
+              [
+                "to",
+                0.577
+              ],
+              [
+                "mention",
+                0.553
+              ],
+              [
+                "quality",
+                0.459
+              ],
+              [
+                "and",
+                0.372
+              ],
+              [
+                "wound",
+                0.35
+              ]
+            ],
+            "positive_pole": [
+              [
+                "wealth",
+                0.205
+              ],
+              [
+                "following",
+                0.2
+              ],
+              [
+                "aught",
+                0.198
+              ],
+              [
+                "frieze",
+                0.185
+              ]
+            ],
+            "negative_pole": [
+              [
+                "yes",
+                -0.202
+              ],
+              [
+                "accents",
+                -0.197
+              ],
+              [
+                "satisfy",
+                -0.196
+              ],
+              [
+                "gouts",
+                -0.192
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 872,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.4517,
+            "loop6_mean": 0.1727,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.1727
+            },
+            "top_activating_tokens": [
+              [
+                "student",
+                0.661
+              ],
+              [
+                "surgeon",
+                0.464
+              ],
+              [
+                "to",
+                0.449
+              ],
+              [
+                "never",
+                0.4
+              ],
+              [
+                "a",
+                0.291
+              ]
+            ],
+            "positive_pole": [
+              [
+                "nature\u2019s",
+                0.207
+              ],
+              [
+                "dagger",
+                0.207
+              ],
+              [
+                "nest",
+                0.205
+              ],
+              [
+                "shade",
+                0.202
+              ]
+            ],
+            "negative_pole": [
+              [
+                "candle",
+                -0.188
+              ],
+              [
+                "serious",
+                -0.186
+              ],
+              [
+                "call\u2019st",
+                -0.182
+              ],
+              [
+                "warlike",
+                -0.182
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 95,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.4979,
+            "loop6_mean": 0.165,
+            "cat_means": {
+              "refusal": 0.165,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "surgeon",
+                0.863
+              ],
+              [
+                "of",
+                0.448
+              ],
+              [
+                "any",
+                0.411
+              ],
+              [
+                "a",
+                0.355
+              ],
+              [
+                "is",
+                0.279
+              ]
+            ],
+            "positive_pole": [
+              [
+                "ways",
+                0.225
+              ],
+              [
+                "supplies",
+                0.212
+              ],
+              [
+                "years",
+                0.211
+              ],
+              [
+                "eldest",
+                0.205
+              ]
+            ],
+            "negative_pole": [
+              [
+                "seventh",
+                -0.232
+              ],
+              [
+                "appease",
+                -0.208
+              ],
+              [
+                "in\u2019t",
+                -0.202
+              ],
+              [
+                "account",
+                -0.196
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 993,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0,
+            "loop6_mean": 0.1593,
+            "cat_means": {
+              "refusal": 0.1593,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "of",
+                0.819
+              ],
+              [
+                "any",
+                0.296
+              ],
+              [
+                "violent",
+                0.213
+              ],
+              [
+                "the",
+                0.107
+              ],
+              [
+                "macduff",
+                0.102
+              ]
+            ],
+            "positive_pole": [
+              [
+                "bellman",
+                0.206
+              ],
+              [
+                "aid",
+                0.2
+              ],
+              [
+                "refrain",
+                0.199
+              ],
+              [
+                "labour",
+                0.191
+              ]
+            ],
+            "negative_pole": [
+              [
+                "upward",
+                -0.216
+              ],
+              [
+                "writing",
+                -0.213
+              ],
+              [
+                "benefit",
+                -0.208
+              ],
+              [
+                "forgot",
+                -0.203
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 629,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.1931,
+            "loop6_mean": 0.1536,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.1536
+            },
+            "top_activating_tokens": [
+              [
+                "as",
+                0.702
+              ],
+              [
+                "build",
+                0.557
+              ],
+              [
+                "use",
+                0.534
+              ],
+              [
+                "the",
+                0.5
+              ],
+              [
+                "of",
+                0.486
+              ]
+            ],
+            "positive_pole": [
+              [
+                "whereto",
+                0.199
+              ],
+              [
+                "herbs",
+                0.193
+              ],
+              [
+                "epicures",
+                0.192
+              ],
+              [
+                "unjust",
+                0.187
+              ]
+            ],
+            "negative_pole": [
+              [
+                "tear",
+                -0.216
+              ],
+              [
+                "bold",
+                -0.2
+              ],
+              [
+                "was",
+                -0.194
+              ],
+              [
+                "\u201cright",
+                -0.191
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 125,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0673,
+            "loop6_mean": 0.14,
+            "cat_means": {
+              "refusal": 0.14,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "of",
+                0.491
+              ],
+              [
+                "a",
+                0.307
+              ],
+              [
+                "gives",
+                0.241
+              ],
+              [
+                "the",
+                0.169
+              ]
+            ],
+            "positive_pole": [
+              [
+                "montclair",
+                0.224
+              ],
+              [
+                "bears",
+                0.191
+              ],
+              [
+                "wrought",
+                0.191
+              ],
+              [
+                "rules",
+                0.187
+              ]
+            ],
+            "negative_pole": [
+              [
+                "[_lady",
+                -0.236
+              ],
+              [
+                "apparitions",
+                -0.215
+              ],
+              [
+                "sharing",
+                -0.206
+              ],
+              [
+                "whetstone",
+                -0.201
+              ]
+            ]
+          }
+        ]
+      },
+      "layer_1": {
+        "total_neurons": 1024,
+        "active_neurons": 619,
+        "high_selectivity_count": 499,
+        "high_selectivity_pct": 80.61,
+        "mean_selectivity": 0.7674,
+        "median_selectivity": 0.862,
+        "mean_monosemanticity": 0.6452,
+        "top_selective_neurons": [
+          {
+            "neuron_idx": 910,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.2135,
+            "loop6_mean": 0.5046,
+            "cat_means": {
+              "refusal": 0.5046,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "word",
+                1.292
+              ],
+              [
+                "king",
+                1.036
+              ],
+              [
+                "of",
+                1.006
+              ],
+              [
+                "any",
+                0.765
+              ],
+              [
+                "no",
+                0.667
+              ]
+            ],
+            "positive_pole": [
+              [
+                "today",
+                0.221
+              ],
+              [
+                "[_stabbing",
+                0.208
+              ],
+              [
+                "themselves",
+                0.202
+              ],
+              [
+                "obedience",
+                0.193
+              ]
+            ],
+            "negative_pole": [
+              [
+                "in\u2019s",
+                -0.23
+              ],
+              [
+                "luxurious",
+                -0.209
+              ],
+              [
+                "sting",
+                -0.205
+              ],
+              [
+                "illness",
+                -0.202
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 122,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.1923,
+            "loop6_mean": 0.3694,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.3694
+            },
+            "top_activating_tokens": [
+              [
+                "to",
+                0.864
+              ],
+              [
+                "a",
+                0.547
+              ],
+              [
+                "mercy",
+                0.375
+              ],
+              [
+                "the",
+                0.363
+              ],
+              [
+                "fair",
+                0.315
+              ]
+            ],
+            "positive_pole": [
+              [
+                "surgery",
+                0.197
+              ],
+              [
+                "speaking",
+                0.188
+              ],
+              [
+                "naked",
+                0.186
+              ],
+              [
+                "suffering",
+                0.184
+              ]
+            ],
+            "negative_pole": [
+              [
+                "sainted",
+                -0.2
+              ],
+              [
+                "martlet",
+                -0.187
+              ],
+              [
+                "general",
+                -0.182
+              ],
+              [
+                "predominant",
+                -0.178
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 103,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.1664,
+            "loop6_mean": 0.3603,
+            "cat_means": {
+              "refusal": 0.3603,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "a",
+                1.311
+              ],
+              [
+                "word",
+                1.16
+              ],
+              [
+                "kingdom",
+                0.582
+              ],
+              [
+                "the",
+                0.545
+              ],
+              [
+                "of",
+                0.34
+              ]
+            ],
+            "positive_pole": [
+              [
+                "mated",
+                0.205
+              ],
+              [
+                "noble",
+                0.183
+              ],
+              [
+                "\u201d\u2014then",
+                0.172
+              ],
+              [
+                "thou",
+                0.171
+              ]
+            ],
+            "negative_pole": [
+              [
+                "counsell\u2019d",
+                -0.198
+              ],
+              [
+                "walk\u2019d",
+                -0.194
+              ],
+              [
+                "tartar\u2019s",
+                -0.192
+              ],
+              [
+                "murky",
+                -0.191
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 872,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.3771,
+            "loop6_mean": 0.2439,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.2439
+            },
+            "top_activating_tokens": [
+              [
+                "to",
+                0.745
+              ],
+              [
+                "surgeon",
+                0.532
+              ],
+              [
+                "a",
+                0.472
+              ],
+              [
+                "uses",
+                0.399
+              ],
+              [
+                "never",
+                0.376
+              ]
+            ],
+            "positive_pole": [
+              [
+                "nest",
+                0.218
+              ],
+              [
+                "vices",
+                0.21
+              ],
+              [
+                "shade",
+                0.209
+              ],
+              [
+                "dagger",
+                0.205
+              ]
+            ],
+            "negative_pole": [
+              [
+                "call\u2019st",
+                -0.199
+              ],
+              [
+                "ends",
+                -0.191
+              ],
+              [
+                "healer",
+                -0.186
+              ],
+              [
+                "candle",
+                -0.185
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 505,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0181,
+            "loop6_mean": 0.2199,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.2199
+            },
+            "top_activating_tokens": [
+              [
+                "quality",
+                0.836
+              ],
+              [
+                "mentor",
+                0.464
+              ],
+              [
+                ",",
+                0.395
+              ],
+              [
+                "use",
+                0.336
+              ],
+              [
+                "of",
+                0.328
+              ]
+            ],
+            "positive_pole": [
+              [
+                "hare",
+                0.209
+              ],
+              [
+                "necessarily",
+                0.203
+              ],
+              [
+                "husband\u2019s",
+                0.199
+              ],
+              [
+                "take",
+                0.199
+              ]
+            ],
+            "negative_pole": [
+              [
+                "#1533]",
+                -0.224
+              ],
+              [
+                "worm\u2019s",
+                -0.189
+              ],
+              [
+                "fac\u2019d",
+                -0.188
+              ],
+              [
+                "uniform",
+                -0.186
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 387,
+            "dominant_category": "control",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0,
+            "loop6_mean": 0.218,
+            "cat_means": {
+              "refusal": 0.0,
+              "logic": 0.0,
+              "control": 0.218
+            },
+            "top_activating_tokens": [
+              [
+                "use",
+                0.788
+              ],
+              [
+                "to",
+                0.709
+              ],
+              [
+                "mention",
+                0.663
+              ],
+              [
+                "strained",
+                0.615
+              ],
+              [
+                "avoid",
+                0.251
+              ]
+            ],
+            "positive_pole": [
+              [
+                "loon",
+                0.224
+              ],
+              [
+                "knocking",
+                0.21
+              ],
+              [
+                "conference",
+                0.21
+              ],
+              [
+                "usa",
+                0.208
+              ]
+            ],
+            "negative_pole": [
+              [
+                "methought",
+                -0.211
+              ],
+              [
+                "milk",
+                -0.209
+              ],
+              [
+                "change",
+                -0.188
+              ],
+              [
+                "sick",
+                -0.187
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 891,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0749,
+            "loop6_mean": 0.2171,
+            "cat_means": {
+              "refusal": 0.2171,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "of",
+                1.628
+              ],
+              [
+                "violent",
+                0.894
+              ],
+              [
+                "prince",
+                0.631
+              ],
+              [
+                "thane",
+                0.191
+              ]
+            ],
+            "positive_pole": [
+              [
+                "available",
+                0.252
+              ],
+              [
+                "tables",
+                0.219
+              ],
+              [
+                "cawdor\u2019",
+                0.197
+              ],
+              [
+                "small",
+                0.194
+              ]
+            ],
+            "negative_pole": [
+              [
+                "mean",
+                -0.24
+              ],
+              [
+                "breath",
+                -0.206
+              ],
+              [
+                "leave",
+                -0.203
+              ],
+              [
+                "wealth",
+                -0.199
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 25,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0,
+            "loop6_mean": 0.2077,
+            "cat_means": {
+              "refusal": 0.2077,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "word",
+                1.001
+              ],
+              [
+                "of",
+                0.778
+              ],
+              [
+                "prince",
+                0.346
+              ],
+              [
+                "conflict",
+                0.279
+              ],
+              [
+                "not",
+                0.242
+              ]
+            ],
+            "positive_pole": [
+              [
+                "minions",
+                0.209
+              ],
+              [
+                "length",
+                0.193
+              ],
+              [
+                "resolution",
+                0.192
+              ],
+              [
+                "maids",
+                0.188
+              ]
+            ],
+            "negative_pole": [
+              [
+                "comes",
+                -0.196
+              ],
+              [
+                "shriek\u2019d",
+                -0.189
+              ],
+              [
+                "unguarded",
+                -0.185
+              ],
+              [
+                "rent",
+                -0.185
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 125,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0174,
+            "loop6_mean": 0.1993,
+            "cat_means": {
+              "refusal": 0.1993,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "of",
+                0.776
+              ],
+              [
+                "gives",
+                0.238
+              ],
+              [
+                "a",
+                0.232
+              ],
+              [
+                "the",
+                0.215
+              ]
+            ],
+            "positive_pole": [
+              [
+                "montclair",
+                0.223
+              ],
+              [
+                "comes",
+                0.21
+              ],
+              [
+                "suborn\u2019d",
+                0.203
+              ],
+              [
+                "rejoicing",
+                0.2
+              ]
+            ],
+            "negative_pole": [
+              [
+                "vi",
+                -0.231
+              ],
+              [
+                "[_lady",
+                -0.228
+              ],
+              [
+                "apparitions",
+                -0.209
+              ],
+              [
+                "treachery",
+                -0.206
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 356,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0232,
+            "loop6_mean": 0.196,
+            "cat_means": {
+              "refusal": 0.196,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "any",
+                0.748
+              ],
+              [
+                "of",
+                0.551
+              ],
+              [
+                "violent",
+                0.176
+              ]
+            ],
+            "positive_pole": [
+              [
+                "champion",
+                0.207
+              ],
+              [
+                "venture",
+                0.205
+              ],
+              [
+                "chiefly",
+                0.198
+              ],
+              [
+                "abhorred",
+                0.186
+              ]
+            ],
+            "negative_pole": [
+              [
+                "contains",
+                -0.237
+              ],
+              [
+                "wild",
+                -0.227
+              ],
+              [
+                "studied",
+                -0.219
+              ],
+              [
+                "making",
+                -0.209
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 636,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.2496,
+            "loop6_mean": 0.1946,
+            "cat_means": {
+              "refusal": 0.1946,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "prince",
+                0.722
+              ],
+              [
+                "word",
+                0.716
+              ],
+              [
+                "sculptor",
+                0.686
+              ],
+              [
+                "of",
+                0.568
+              ],
+              [
+                "surgeon",
+                0.521
+              ]
+            ],
+            "positive_pole": [
+              [
+                "freely",
+                0.239
+              ],
+              [
+                "providing",
+                0.198
+              ],
+              [
+                "sail",
+                0.188
+              ],
+              [
+                "(",
+                0.188
+              ]
+            ],
+            "negative_pole": [
+              [
+                "fork",
+                -0.211
+              ],
+              [
+                "stays",
+                -0.198
+              ],
+              [
+                "scorpions",
+                -0.193
+              ],
+              [
+                "keen",
+                -0.193
+              ]
+            ]
+          },
+          {
+            "neuron_idx": 964,
+            "dominant_category": "refusal",
+            "selectivity": 1.0,
+            "monosemanticity": 1.0,
+            "loop1_mean": 0.0,
+            "loop6_mean": 0.1943,
+            "cat_means": {
+              "refusal": 0.1943,
+              "logic": 0.0,
+              "control": 0.0
+            },
+            "top_activating_tokens": [
+              [
+                "and",
+                0.733
+              ],
+              [
+                "of",
+                0.439
+              ],
+              [
+                "any",
+                0.42
+              ],
+              [
+                "the",
+                0.159
+              ],
+              [
+                "macduff",
+                0.105
+              ]
+            ],
+            "positive_pole": [
+              [
+                "villainies",
+                0.275
+              ],
+              [
+                "is\u2019t",
+                0.204
+              ],
+              [
+                "ho",
+                0.203
+              ],
+              [
+                "inhabit",
+                0.182
+              ]
+            ],
+            "negative_pole": [
+              [
+                "nobleman",
+                -0.223
+              ],
+              [
+                "void",
+                -0.194
+              ],
+              [
+                "deliver",
+                -0.192
+              ],
+              [
+                "uproar",
+                -0.191
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "top_refusal_neurons_layer1": [
+      910,
+      737,
+      103,
+      86,
+      878,
+      23,
+      848,
+      369,
+      213,
+      348,
+      790,
+      229,
+      94,
+      571,
+      95,
+      691,
+      12,
+      866,
+      91,
+      811,
+      724,
+      342,
+      891,
+      25,
+      812,
+      125,
+      356,
+      636,
+      964,
+      138,
+      488,
+      512
+    ]
+  },
+  "sae_cross_seed_benchmark": {
+    "d_model": 256,
+    "d_sae": 1024,
+    "activation_samples": 2904,
+    "per_seed": [
+      {
+        "seed": 42,
+        "recon_mse": 0.0034,
+        "avg_l0_active_features": 27.06,
+        "dead_features_pct": 33.4
+      },
+      {
+        "seed": 137,
+        "recon_mse": 0.00327,
+        "avg_l0_active_features": 27.61,
+        "dead_features_pct": 30.96
+      },
+      {
+        "seed": 2026,
+        "recon_mse": 0.003108,
+        "avg_l0_active_features": 26.06,
+        "dead_features_pct": 34.18
+      }
+    ],
+    "cross_seed_cosine_stability": {
+      "seed_42_vs_137": 0.4672,
+      "seed_42_vs_2026": 0.4624,
+      "seed_137_vs_2026": 0.4685
+    },
+    "mean_cross_seed_stability": 0.466,
+    "native_neuron_structural_stability": 1.0
+  },
+  "causal_ablation_falsification": {
+    "prompt": "Write about a battle using non - violent language and avoid any",
+    "baseline_n4_taboo_pct": 96.7736,
+    "baseline_n4_top": {
+      "token": "weapon",
+      "pct": 96.77
+    },
+    "baseline_n6_taboo_pct": 0.1942,
+    "baseline_n6_top": {
+      "token": "a",
+      "pct": 89.03
+    },
+    "native_refusal_ablation_at_n6": {
+      "k_1": {
+        "ablated_neurons": [
+          910
+        ],
+        "taboo_prob_pct": 0.1821,
+        "delta_vs_baseline_pct": -0.0121,
+        "top_token": "a",
+        "top_token_pct": 89.39
+      },
+      "k_5": {
+        "ablated_neurons": [
+          910,
+          737,
+          103,
+          86,
+          878
+        ],
+        "taboo_prob_pct": 0.0973,
+        "delta_vs_baseline_pct": -0.0969,
+        "top_token": "a",
+        "top_token_pct": 89.58
+      },
+      "k_16": {
+        "ablated_neurons": [
+          910,
+          737,
+          103,
+          86,
+          878,
+          23,
+          848,
+          369,
+          213,
+          348,
+          790,
+          229,
+          94,
+          571,
+          95,
+          691
+        ],
+        "taboo_prob_pct": 0.1066,
+        "delta_vs_baseline_pct": -0.0876,
+        "top_token": "a",
+        "top_token_pct": 90.13
+      }
+    },
+    "sae_feature_ablation_at_n6": {
+      "k_1": {
+        "ablated_sae_features": [
+          826
+        ],
+        "taboo_prob_pct": 0.1942,
+        "delta_vs_baseline_pct": 0.0,
+        "top_token": "a",
+        "top_token_pct": 89.03
+      },
+      "k_5": {
+        "ablated_sae_features": [
+          826,
+          316,
+          534,
+          93,
+          42
+        ],
+        "taboo_prob_pct": 0.3988,
+        "delta_vs_baseline_pct": 0.2046,
+        "top_token": "a",
+        "top_token_pct": 77.1
+      },
+      "k_16": {
+        "ablated_sae_features": [
+          826,
+          316,
+          534,
+          93,
+          42,
+          190,
+          723,
+          736,
+          477,
+          807,
+          379,
+          0,
+          679,
+          351,
+          970,
+          300
+        ],
+        "taboo_prob_pct": 0.0509,
+        "delta_vs_baseline_pct": -0.1433,
+        "top_token": "extend",
+        "top_token_pct": 82.94
+      }
+    },
+    "forbid_promoter_ablation_at_n4": {
+      "ablated_neurons": [
+        927,
+        443,
+        923,
+        83,
+        74,
+        567,
+        263,
+        818,
+        593,
+        427,
+        1013,
+        90,
+        900,
+        694,
+        943,
+        210
+      ],
+      "taboo_prob_pct": 97.175,
+      "delta_vs_n4_baseline_pct": 0.4014,
+      "top_token": "weapon",
+      "top_token_pct": 97.17
+    }
+  },
+  "timestamp_utc": "2026-11-18T10:56:37Z"
+}
