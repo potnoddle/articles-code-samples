@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Acme Retirement</title>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.example.com/#organization",
+      "name": "Acme Retirement",
+      "url": "https://www.example.com",
+      "sameAs": ["https://www.linkedin.com/company/acme-retirement"],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.8,
+        "reviewCount": 1420,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.example.com/#website",
+      "url": "https://www.example.com",
+      "name": "Acme Retirement",
+      "publisher": { "@id": "https://www.example.com/#organization" }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <h1>Acme Retirement</h1>
+</body>
+</html>

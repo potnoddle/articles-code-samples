@@ -32,7 +32,8 @@ articles-code-samples/
 │
 └── Web-Dev/
     ├── Edge-Origin-Caching/ — Cloudflare Worker edge cache layers and automated purge orchestration
-    └── Brand-Constitution/ — Gherkin behavioral specifications, automated Markdown brand-linters, and CI/CD gates
+    ├── Brand-Constitution/ — Gherkin behavioral specifications, automated Markdown brand-linters, and CI/CD gates
+    └── Google-Rich-Results/ — Connected JSON-LD @graph builder (Organization, WebSite, AggregateRating) and Playwright SERP validation harness
 ```
 
 ## 🚀 Navigation & Quickstart
@@ -52,6 +53,7 @@ articles-code-samples/
   - **[Refactoring Content Types](Optimizely/Refactoring-Content-Types/README.md)**: Concrete C# code samples demonstrating zero-data-loss content model upgrades with GUID anchoring and `MigrationStep`.
   - **[CMS Code Smells](Optimizely/CMS-Code-Smells/README.md)**: Strongly-typed `SiteSettingsBlock`, dynamic TinyMCE configuration, and Roslyn-driven content hygiene audits.
 - **[Brand Constitution Suite](Brand-Constitution/README.md)**: Executable Markdown brand constitutions, Gherkin validation suites, automated GitHub Actions linters, and empirical LoRA aesthetic drift benchmarks.
+- **[Google Rich Results Suite](Web-Dev/Google-Rich-Results/README.md)**: Accompanying *Google Rich Results & SERP Prominence*, providing a connected JSON-LD `@graph` builder (`Organization`, `WebSite`, `AggregateRating`), defensive rating suppression, HTML fixtures, and Playwright assertions.
 
 ## Published & Upcoming Articles with Code Samples
 
@@ -77,6 +79,7 @@ articles-code-samples/
 | **OpenClaw Advantage** | OpenClaw Advantage: Six AI Agents, One Box (Part 7) | ✅ Published | [OpenClaw/starter-workspace/](OpenClaw/starter-workspace/README.md) |
 | **OpenClaw Advantage** | OpenClaw Advantage: Autonomous Agent Architecture Playbook (Part 8) | ✅ Published | [OpenClaw/starter-workspace/](OpenClaw/starter-workspace/README.md) |
 | **Web Architecture** | Brand Constitution: Executable Gherkin & Markdown Brand Linters | ✅ Published | [Brand-Constitution/](Brand-Constitution/README.md) |
+| **Web Architecture** | Google Rich Results & SERP Prominence: Unlocking Visual Real Estate and Entity Authority | ⏳ Upcoming | [Web-Dev/Google-Rich-Results/](Web-Dev/Google-Rich-Results/README.md) |
 | **Context Architectures** | The 1M Output Trap: Will Massive Context Kill Planning? | ✅ Published | [OpenClaw/starter-workspace/](OpenClaw/starter-workspace/README.md) |
 | **RTX Spark** | Hermes and the RTX Spark Toolchain (Part 00) | 📝 In Progress | [RTX-Spark/](RTX-Spark/README.md) |
 | **RTX Spark** | Privacy-First Personal Data Applications on NVIDIA Grace Blackwell Silicon (Part 01) | 📝 In Progress | [RTX-Spark/](RTX-Spark/README.md) |
