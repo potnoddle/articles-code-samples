@@ -11,7 +11,7 @@ Builds on the defensive patterns from the schema-validation experiment and adds:
 ## Quick Start
 
 ```bash
-cd Web-Dev/Google-Rich-Results
+cd Google-Rich-Results
 npm install
 npx playwright install chromium
 npm test
