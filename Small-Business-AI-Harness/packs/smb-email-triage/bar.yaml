@@ -1,0 +1,12 @@
+pack_id: smb-email-triage
+policy_version: "1.0"
+disclosure_token: "[Automated AI Assistant]"
+approved_policy_codes:
+  - "STD-HOURS"
+  - "STD-BOOKING"
+  - "STD-ORDER-TRACK"
+forbidden_commitment_patterns:
+  - "(?i)\\b(refund|reimburse|compensate|waive|voucher|credit note)\\b"
+  - "(?i)\\b\\d+%\\s*(off|discount)\\b"
+  - "(?i)(?:\\u00a3|\\bGBP\\b|\\bUSD\\b)\\s*\\d+(?:\\.\\d+)?\\s*(?:refund|off|credit|compensation)"
+require_one_to_one_question_coverage: true

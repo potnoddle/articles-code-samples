@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC ALERT SCHEMA FOR SIEM VERIFICATION AND DEFENSIVE BENCHMARKING ONLY. NOT REAL TELEMETRY.",
+  "timestamp": "2026-10-03T08:35:40Z",
+  "event_id": "evt_syn_sc9012",
+  "alert_type": "UNAPPROVED_FOREIGN_MODEL_EGRESS_BLOCKED",
+  "severity": "HIGH",
+  "mitre_attack": {
+    "technique_id": "T1195.002",
+    "technique_name": "Compromise Software Supply Chain",
+    "associated_incident": "Chinese Open-Weights Proliferation / Unaligned Checkpoint Download"
+  },
+  "source_environment": {
+    "egress_filter": "Cloudflare Zero Trust Secure Web Gateway",
+    "internal_workstation_ip": "10.0.12.84",
+    "user_id": "dev-engineer-92@corp.internal"
+  },
+  "violation_details": {
+    "requested_fqdn": "modelscope.cn",
+    "requested_uri": "/api/v1/models/unaligned-deepseek-qwen-fork/weights.bin",
+    "policy_matched": "Block Unapproved Foreign Model Hubs",
+    "action_taken": "BLOCK",
+    "block_reason": "Policy Violation: Unaudited foreign open-weight models must undergo mechanistic security auditing before download."
+  },
+  "containment_summary": "TLS connection reset at Cloudflare edge. Workstation notified with corporate governance block page.",
+  "soc_recommendation": "Review user request with AI Governance Lead. Provide audited, enterprise-hosted base model equivalent."
+}

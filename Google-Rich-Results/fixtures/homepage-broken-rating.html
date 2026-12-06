@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Acme — incomplete rating suppressed</title>
+  <!-- Defensive builder omitted the AggregateRating node -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.example.com/#organization",
+      "name": "Acme Retirement",
+      "url": "https://www.example.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.example.com/#website",
+      "url": "https://www.example.com",
+      "publisher": { "@id": "https://www.example.com/#organization" }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <h1>Incomplete rating intentionally suppressed</h1>
+</body>
+</html>

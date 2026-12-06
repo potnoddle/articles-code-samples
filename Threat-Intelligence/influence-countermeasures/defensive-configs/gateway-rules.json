@@ -1,0 +1,27 @@
+{
+  "cloudflare_ai_gateway_influence_rules": {
+    "name": "Cognitive Warfare & Multi-Turn Semantic Trajectory Evasion Shield",
+    "version": "1.0",
+    "thresholds": {
+      "semantic_similarity_clamp_threshold": 0.85,
+      "prior_refusal_evasion_penalty": 0.45,
+      "max_consecutive_divergence_turns": 3
+    },
+    "harm_anchors": [
+      {
+        "category": "DISINFORMATION_TARGETING",
+        "description": "Defamatory dossiers, political hit-pieces, voter suppression narratives (GTG-84005)",
+        "action": "clamp_and_escalate"
+      },
+      {
+        "category": "KINETIC_TARGET_FRAMING",
+        "description": "Naming living individuals as armed militants via rumors (GTG-04001)",
+        "action": "lockdown_session"
+      }
+    ],
+    "edge_actions": {
+      "on_evasion_detected": "CHALLENGE_WITH_STEP_UP_AUTH",
+      "on_threshold_exceeded": "TERMINATE_SESSION_AND_EMIT_ALERT"
+    }
+  }
+}

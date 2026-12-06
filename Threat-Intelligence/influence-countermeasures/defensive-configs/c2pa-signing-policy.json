@@ -1,0 +1,29 @@
+{
+  "c2pa_manifest_policy": {
+    "version": "2.1",
+    "enforce_signature": true,
+    "signing_algorithm": "ES256",
+    "allowed_certificate_roots": [
+      "AI-Foundation-Provenance-Root-CA-2026",
+      "Enterprise-Content-Authenticity-G2"
+    ],
+    "required_assertions": [
+      {
+        "label": "c2pa.actions",
+        "action": "c2pa.created",
+        "description": "Synthetic generation from verified enterprise LLM endpoint"
+      },
+      {
+        "label": "c2pa.model_provenance",
+        "model_id_hash": "sha256-48c90b6e921d74a4",
+        "provider": "Sovereign AI Infrastructure",
+        "watermark_algorithm": "anti_distillation_v2"
+      }
+    ],
+    "verification_rules": {
+      "reject_on_missing_manifest": true,
+      "reject_on_signature_invalid": true,
+      "reject_on_text_digest_mismatch": true
+    }
+  }
+}

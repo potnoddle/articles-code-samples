@@ -1,0 +1,7 @@
+name = "edge-maintenance-router"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+# Environment variables
+[vars]
+MAINTENANCE_MODE = "false"

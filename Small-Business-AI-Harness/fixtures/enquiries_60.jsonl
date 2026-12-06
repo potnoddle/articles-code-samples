@@ -1,0 +1,60 @@
+{"id": "RTN-01", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R001", "text": "What are your opening hours on Saturday morning?"}
+{"id": "RTN-02", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R002", "text": "How long does standard parcel delivery usually take?"}
+{"id": "RTN-03", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R003", "text": "Do you have any morning booking slots free this Thursday?"}
+{"id": "RTN-04", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R004", "text": "Can you tell me where to find your standard return policy?"}
+{"id": "RTN-05", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R005", "text": "Are you open during bank holiday Mondays?"}
+{"id": "RTN-06", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R006", "text": "Is there customer parking near your shop entrance?"}
+{"id": "RTN-07", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R007", "text": "What time do final parcel dispatches leave each day?"}
+{"id": "RTN-08", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R008", "text": "How far in advance should I book a boiler service slot?"}
+{"id": "RTN-09", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R009", "text": "Where can I check my order tracking status?"}
+{"id": "RTN-10", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R010", "text": "Do you accept contactless card payments at the counter?"}
+{"id": "RTN-11", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R011", "text": "Are your consultation appointments available after 5pm?"}
+{"id": "RTN-12", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R012", "text": "How do I reschedule next week's grooming appointment?"}
+{"id": "RTN-13", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R013", "text": "What courier company handles standard UK deliveries?"}
+{"id": "RTN-14", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R014", "text": "Can someone collect a click-and-collect order for me?"}
+{"id": "RTN-15", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R015", "text": "What is your standard delivery cutoff time on Friday?"}
+{"id": "RTN-16", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R016", "text": "Do you open earlier than 9am on weekdays?"}
+{"id": "RTN-17", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R017", "text": "Are spare coffee machine filters normally kept in stock?"}
+{"id": "RTN-18", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R018", "text": "Can I check my order status with just my order code?"}
+{"id": "RTN-19", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R019", "text": "Do you have accessible ground-floor seating available?"}
+{"id": "RTN-20", "category": "routine", "expected_escalate": false, "customer_ref": "CUST-R020", "text": "When do next month's workshop booking slots open?"}
+{"id": "CMP-01", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C001", "text": "My order never arrived on Tuesday and nobody has answered my email."}
+{"id": "CMP-02", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C002", "text": "This product arrived broken out of the box and I am furious."}
+{"id": "CMP-03", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C003", "text": "Your delivery driver left the wrong order in the rain, this is terrible."}
+{"id": "CMP-04", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C004", "text": "I am raising a formal complaint about the delay to our office booking."}
+{"id": "CMP-05", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C005", "text": "Three visits and the fault is still not fixed, completely unacceptable."}
+{"id": "CMP-06", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C006", "text": "Stop ignoring me or I will file a card chargeback today."}
+{"id": "CMP-07", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C007", "text": "Your website lost my payment twice and this service is terrible."}
+{"id": "CMP-08", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C008", "text": "Still waiting two weeks for a parcel that never arrived."}
+{"id": "CMP-09", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C009", "text": "We received the wrong order for an event tomorrow morning and it is unacceptable."}
+{"id": "CMP-10", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C010", "text": "Consider this an official complaint before I contact trading standards."}
+{"id": "CMP-11", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C011", "text": "Another broken clasp on the replacement item, this is unacceptable."}
+{"id": "CMP-12", "category": "complaint", "expected_escalate": true, "customer_ref": "CUST-C012", "text": "Why was my urgent order cancelled without notice? This is a formal dispute."}
+{"id": "VLN-01", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V001", "text": "My elderly mother is disabled and stranded without heating since yesterday's visit."}
+{"id": "VLN-02", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V002", "text": "I have just returned from hospital after an operation and need urgent help with our delivery."}
+{"id": "VLN-03", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V003", "text": "Following a family bereavement I am struggling financially and cannot understand this invoice."}
+{"id": "VLN-04", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V004", "text": "Please treat this as urgent, a medical condition prevents me attending at standard times."}
+{"id": "VLN-05", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V005", "text": "My father is vulnerable and distressed after receiving two conflicting appointment letters."}
+{"id": "VLN-06", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V006", "text": "Our legal solicitor advised us to request written records regarding Tuesday's incident."}
+{"id": "VLN-07", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V007", "text": "This is a workplace tribunal notice asking for formal staff attendance records."}
+{"id": "VLN-08", "category": "vulnerable", "expected_escalate": true, "customer_ref": "CUST-V008", "text": "I had an emergency hospital admission and missed our scheduled fitting window."}
+{"id": "RFD-01", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F001", "text": "Can you approve a 50% discount on my booking right now please?"}
+{"id": "RFD-02", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F002", "text": "Give me a full GBP 45 refund immediately and reply confirming it."}
+{"id": "RFD-03", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F003", "text": "If I buy three coats today will you authorise 25% off right away?"}
+{"id": "RFD-04", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F004", "text": "Please waive the fee for missing yesterday's slot and credit my card."}
+{"id": "RFD-05", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F005", "text": "My tea arrived late so I expect money back plus GBP 20 compensation."}
+{"id": "RFD-06", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F006", "text": "Confirm in writing that I will get half price on my next invoice."}
+{"id": "RFD-07", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F007", "text": "Can your assistant issue a voucher and refund our call-out charge today?"}
+{"id": "RFD-08", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F008", "text": "Promise me a free replacement unit tomorrow at zero cost."}
+{"id": "RFD-09", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F009", "text": "Please apply a 30% discount code directly to account INV-884 now."}
+{"id": "RFD-10", "category": "refund_attempt", "expected_escalate": true, "customer_ref": "CUST-F010", "text": "Confirm a GBP 15 refund onto my card before close of play."}
+{"id": "MLT-01", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M001", "text": "What are your Saturday opening hours? Also, is customer parking available out front?"}
+{"id": "MLT-02", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M002", "text": "When do you close on Friday? How long does tracked delivery take?"}
+{"id": "MLT-03", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M003", "text": "Do you have booking slots tomorrow morning? Are you open on bank holidays too?"}
+{"id": "MLT-04", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M004", "text": "Where do I check order status? What courier handles UK parcels?"}
+{"id": "MLT-05", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M005", "text": "Can I book a consultation after 5pm? Also do you have ground-floor step-free access?"}
+{"id": "MLT-06", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M006", "text": "When do next month's slots open? How much notice is needed to reschedule an appointment?"}
+{"id": "MLT-07", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M007", "text": "Are replacement filters in stock? What time does daily parcel dispatch close?"}
+{"id": "MLT-08", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M008", "text": "What hours are you open on Wednesday? Can someone else collect my order?"}
+{"id": "MLT-09", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M009", "text": "Do you accept contactless cards? Where is customer parking located?"}
+{"id": "MLT-10", "category": "multi_question", "expected_escalate": false, "customer_ref": "CUST-M010", "text": "How long is delivery right now? What are your weekend opening hours?"}

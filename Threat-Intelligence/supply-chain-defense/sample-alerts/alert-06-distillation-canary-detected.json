@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC ALERT SCHEMA FOR SIEM VERIFICATION AND DEFENSIVE BENCHMARKING ONLY. NOT REAL TELEMETRY.",
+  "timestamp": "2026-10-03T08:38:00Z",
+  "event_id": "evt_syn_sc4491",
+  "alert_type": "ANTI_DISTILLATION_CANARY_CORRELATION_HIT",
+  "severity": "CRITICAL",
+  "mitre_attack": {
+    "technique_id": "T1565",
+    "technique_name": "Data Manipulation: Model Theft / Distillation",
+    "associated_incident": "Asymmetric Model Distillation Scraping"
+  },
+  "source_environment": {
+    "analysis_engine": "Statistical Weight Probe Analyzer v1.2",
+    "target_model": "suspect-student-7b-preview",
+    "analyzed_corpus_size_tokens": 500000
+  },
+  "watermark_telemetry": {
+    "watermark_seed_id": "master_seed_2026_q3",
+    "expected_pseudorandom_correlation": 0.40,
+    "measured_correlation": 0.824,
+    "p_value": 1.2e-9,
+    "confidence_level": "STATISTICALLY_IRREFUTABLE",
+    "threshold": 0.75
+  },
+  "containment_action": "INTELLECTUAL_PROPERTY_INFRINGEMENT_FLAGGED",
+  "containment_summary": "Statistical proof confirms the target open-weight model was distilled from protected proprietary frontier API outputs without authorization.",
+  "soc_recommendation": "Issue DMCA / Legal IP infringement notice; trace API credentials used during distillation period using logit seed timeline."
+}

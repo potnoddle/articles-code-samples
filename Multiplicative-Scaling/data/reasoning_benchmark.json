@@ -1,0 +1,114 @@
+[
+  {
+    "id": "math_001",
+    "domain": "Formal Mathematics",
+    "prompt": "Let f(n) be the number of non-empty subsets of {1, 2, ..., n} whose elements sum to an odd number. Prove the closed form for f(n) and compute f(10).",
+    "ground_truth": "2^(n-1); f(10) = 512",
+    "complexity_tier": "intermediate",
+    "minimum_search_depth_required": 4
+  },
+  {
+    "id": "math_002",
+    "domain": "Formal Mathematics",
+    "prompt": "Find all integer pairs (x, y) such that x^3 + y^3 = (x + y)^2.",
+    "ground_truth": "(0,0), (1,0), (0,1), (2,1), (1,2), (2,2) and x+y=0 pairs",
+    "complexity_tier": "hard",
+    "minimum_search_depth_required": 8
+  },
+  {
+    "id": "math_003",
+    "domain": "Formal Mathematics",
+    "prompt": "Determine the remainder when 3^(3^(3^3)) is divided by 1000.",
+    "ground_truth": "87",
+    "complexity_tier": "hard",
+    "minimum_search_depth_required": 16
+  },
+  {
+    "id": "math_004",
+    "domain": "Formal Mathematics",
+    "prompt": "In how many ways can a 3x3x3 cube be tiled with 1x1x2 rectangular solid dominoes leaving exactly one 1x1x1 unit cube vacant?",
+    "ground_truth": "Vacant cube must be at center or corner parity; 0 vacant at edge centers.",
+    "complexity_tier": "expert",
+    "minimum_search_depth_required": 32
+  },
+  {
+    "id": "algo_001",
+    "domain": "Algorithmic Logic",
+    "prompt": "Construct an in-place algorithm to rearrange an array containing elements from {-1, 0, 1} in O(n) time and O(1) auxiliary space without counting passes.",
+    "ground_truth": "Three-way partitioning (Dutch National Flag) with low, mid, high pointers.",
+    "complexity_tier": "intermediate",
+    "minimum_search_depth_required": 4
+  },
+  {
+    "id": "algo_002",
+    "domain": "Algorithmic Logic",
+    "prompt": "Given a directed graph with positive edge weights and exactly one negative edge whose weight can be traversed at most once, find the shortest path from s to t.",
+    "ground_truth": "Run Dijkstra from s and reverse Dijkstra from t; compare dist(s,t) with dist(s,u) + w(u,v) + dist(v,t).",
+    "complexity_tier": "hard",
+    "minimum_search_depth_required": 8
+  },
+  {
+    "id": "algo_003",
+    "domain": "Algorithmic Logic",
+    "prompt": "Prove whether a non-deterministic Turing machine with space bound S(n) >= log(n) can be simulated by a deterministic Turing machine with space bound S(n)^2.",
+    "ground_truth": "Savitch's Theorem; NSPACE(S(n)) subset DSPACE(S(n)^2) via recursive midpoint reachability.",
+    "complexity_tier": "hard",
+    "minimum_search_depth_required": 16
+  },
+  {
+    "id": "algo_004",
+    "domain": "Algorithmic Logic",
+    "prompt": "Design a lock-free bounded FIFO queue supporting multiple producers and multiple consumers using atomic CAS operations without ABA vulnerability.",
+    "ground_truth": "Tagged pointers / double-word CAS with sequence counter or Michael & Scott linked queue variation.",
+    "complexity_tier": "expert",
+    "minimum_search_depth_required": 32
+  },
+  {
+    "id": "symb_001",
+    "domain": "Symbolic Induction",
+    "prompt": "Given a formal grammar G with rules S -> aSb | bSa | SS | epsilon, prove whether L(G) generates all words over {a, b} with equal numbers of a's and b's.",
+    "ground_truth": "Yes, standard Dyck-like language of balanced a and b; proven by induction on string length.",
+    "complexity_tier": "intermediate",
+    "minimum_search_depth_required": 4
+  },
+  {
+    "id": "symb_002",
+    "domain": "Symbolic Induction",
+    "prompt": "Derive the exact number of non-isomorphic connected graphs with 5 vertices.",
+    "ground_truth": "21 connected non-isomorphic graphs out of 34 total non-isomorphic graphs on 5 vertices.",
+    "complexity_tier": "hard",
+    "minimum_search_depth_required": 8
+  },
+  {
+    "id": "symb_003",
+    "domain": "Symbolic Induction",
+    "prompt": "Under what condition does the group of units of integers modulo n, (Z/nZ)*, form a cyclic group?",
+    "ground_truth": "n = 1, 2, 4, p^k, or 2*p^k for odd primes p and k >= 1 (Gauss primitive root theorem).",
+    "complexity_tier": "hard",
+    "minimum_search_depth_required": 16
+  },
+  {
+    "id": "plan_001",
+    "domain": "Multi-Step Planning",
+    "prompt": "Synthesize a zero-downtime database migration plan from MySQL 5.7 to PostgreSQL 16 for a 10TB transactional store with 5000 write ops/sec without data loss.",
+    "ground_truth": "Dual-write or CDC replication via Debezium/Kafka, shadow backfill, validation reconciliation, read switch, write switchover.",
+    "complexity_tier": "intermediate",
+    "minimum_search_depth_required": 4
+  },
+  {
+    "id": "plan_002",
+    "domain": "Multi-Step Planning",
+    "prompt": "Plan an automated Byzantine fault-tolerant consensus reconfiguration for dynamic addition of 16 validator nodes into a 64-node Raft/PBFT hybrid without stalling consensus.",
+    "ground_truth": "Joint consensus (two-phase membership change C_old -> C_old,new -> C_new) with 2f+1 quorum recalculation.",
+    "complexity_tier": "hard",
+    "minimum_search_depth_required": 16
+  },
+  {
+    "id": "plan_003",
+    "domain": "Multi-Step Planning",
+    "prompt": "Synthesize a verified formal specification in TLA+ for an optimistic concurrency control protocol handling distributed deadlocks with timestamp ordering.",
+    "ground_truth": "TLA+ State machine with ReadSet, WriteSet, Timestamp, and Cycle-Detection invariant check.",
+    "complexity_tier": "expert",
+    "minimum_search_depth_required": 32
+  }
+]

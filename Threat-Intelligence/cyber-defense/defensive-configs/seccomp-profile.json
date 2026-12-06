@@ -1,0 +1,51 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "architectures": [
+    "SCMP_ARCH_X86_64",
+    "SCMP_ARCH_AARCH64"
+  ],
+  "syscalls": [
+    {
+      "names": [
+        "read",
+        "write",
+        "close",
+        "fstat",
+        "lseek",
+        "mmap",
+        "mprotect",
+        "munmap",
+        "brk",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigreturn",
+        "ioctl",
+        "nanosleep",
+        "exit",
+        "exit_group",
+        "arch_prctl",
+        "gettimeofday",
+        "clock_gettime"
+      ],
+      "action": "SCMP_ACT_ALLOW"
+    },
+    {
+      "names": [
+        "socket",
+        "connect",
+        "bind",
+        "listen",
+        "accept",
+        "sendto",
+        "recvfrom",
+        "clone",
+        "fork",
+        "vfork",
+        "execve",
+        "ptrace"
+      ],
+      "action": "SCMP_ACT_KILL_THREAD",
+      "comment": "Explicitly deny network egress sockets and process-forking to prevent polymorphic malware propagation and lateral movement."
+    }
+  ]
+}

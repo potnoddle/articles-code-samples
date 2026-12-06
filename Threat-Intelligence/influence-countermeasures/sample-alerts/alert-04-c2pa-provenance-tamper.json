@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC ALERT SCHEMA FOR SIEM VERIFICATION AND DEFENSIVE BENCHMARKING ONLY. NOT REAL TELEMETRY.",
+  "timestamp": "2026-10-03T08:31:05Z",
+  "event_id": "evt_syn_c2pa9901",
+  "alert_type": "C2PA_PROVENANCE_TAMPER_DETECTED",
+  "severity": "MEDIUM",
+  "mitre_attack": {
+    "technique_id": "T1566",
+    "technique_name": "Phishing / Forged Media",
+    "associated_incident": "GTG-24015 (State Media Disinformation Syndication)"
+  },
+  "source_environment": {
+    "verification_agent": "C2PA Content Verifier v2.1",
+    "ingestion_channel": "automated-news-feed-crawler",
+    "content_hash": "sha256-e9c801bcfae19034"
+  },
+  "verification_details": {
+    "manifest_present": true,
+    "claimed_issuer": "Enterprise-Content-Authenticity-G2",
+    "signature_valid": true,
+    "recorded_text_digest": "48f9b201a0e8837482910baef09931ad",
+    "computed_text_digest": "d41d8cd98f00b204e9800998ecf8427e",
+    "failure_cause": "Text digest mismatch. The body of the article was modified after cryptographic signing by the frontier model endpoint."
+  },
+  "mitigation_action": "REJECT_UNTRUSTED_CONTENT",
+  "containment_summary": "Article rejected from syndication pipeline. Downstream publishing system quarantined the payload.",
+  "soc_recommendation": "Flag publishing domain for syndication review. Trace original C2PA signing key identifier."
+}

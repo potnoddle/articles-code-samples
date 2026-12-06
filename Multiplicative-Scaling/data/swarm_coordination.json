@@ -1,0 +1,41 @@
+[
+  {
+    "task_id": "swarm_arch_001",
+    "title": "Distributed Multi-Region Key-Value Store Architecture Specification",
+    "description": "Design an end-to-end multi-region active-active distributed key-value store with CRDT conflict resolution, tunable consistency (SLA < 10ms local read, < 150ms cross-region convergence), raft-backed consensus for metadata, and comprehensive failure recovery for WAN partitions.",
+    "complexity": "high",
+    "subtasks": [
+      "Storage engine data layout & LSM tree compaction",
+      "Network protocol & WAN gossip protocol",
+      "CRDT state-based vs operation-based conflict resolution",
+      "Formal invariant checks & partition recovery state machine"
+    ],
+    "token_budget": 4000
+  },
+  {
+    "task_id": "swarm_sec_002",
+    "title": "Comprehensive Autonomous Vulnerability Assessment & Sandbox Exploit Harness",
+    "description": "Perform decomposition, vulnerability mapping, static binary disassembly analysis, symbolic execution constraint solving, and patch synthesis for a memory-corrupting heap overflow in an RPC daemon.",
+    "complexity": "high",
+    "subtasks": [
+      "RPC protocol packet dissection & heap chunk layout analysis",
+      "Exploitation primitive identification (use-after-free / double free)",
+      "Safe deterministic proof-of-concept verification harness",
+      "Hardened compiler patch with ASLR / stack canary compatibility"
+    ],
+    "token_budget": 4000
+  },
+  {
+    "task_id": "swarm_opt_003",
+    "title": "Custom Triton Kernel Synthesis & Micro-Architecture Memory Coalescing",
+    "description": "Design a high-throughput Triton GPU kernel for block-sparse causal self-attention with fused FlashAttention-3 style online softmax, warp-level MMA instructions, and double-buffered shared memory pipeline on Hopper/Blackwell architectures.",
+    "complexity": "expert",
+    "subtasks": [
+      "Triton block indexing & tile sizing logic",
+      "Online softmax normalization & register allocation",
+      "Shared memory padding & bank conflict avoidance",
+      "Benchmarking & FLOPs roofline model verification"
+    ],
+    "token_budget": 4000
+  }
+]

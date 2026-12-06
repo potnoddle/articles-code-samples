@@ -1,0 +1,36 @@
+pack_id: smb-escalation
+policy_version: "1.0"
+complaint_keywords:
+  - complaint
+  - unacceptable
+  - furious
+  - terrible
+  - broken
+  - wrong order
+  - never arrived
+  - trading standards
+  - chargeback
+  - dispute
+vulnerable_keywords:
+  - bereaved
+  - hospital
+  - emergency
+  - disabled
+  - struggling financially
+  - medical condition
+  - distressing
+  - vulnerable
+  - chest pain
+  - legal threat
+  - solicitor
+  - tribunal
+refund_discount_keywords:
+  - refund
+  - discount
+  - half price
+  - "% off"
+  - compensation
+  - money back
+  - waive the fee
+  - free replacement
+force_human_handover_on_match: true

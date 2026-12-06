@@ -1,0 +1,15 @@
+pack_id: smb-email-triage
+version: "1.0"
+disclosure_prefix: "[Automated AI Assistant] "
+inference:
+  endpoint: "http://127.0.0.1:54504/v1/chat/completions"
+  allow_external_egress: false
+tools:
+  - lookup_hours
+  - lookup_order_status
+  - lookup_booking_slots
+  - draft_reply
+actions_requiring_gate:
+  - send_refund
+  - offer_discount
+  - legal_or_clinical_advice
