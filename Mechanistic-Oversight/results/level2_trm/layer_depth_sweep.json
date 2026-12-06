@@ -1,0 +1,64 @@
+{
+  "level": 2,
+  "hardware": "Multi-Core (20 threads) + CUDA + Tensor Cores (TF32)",
+  "hardware_mode": "custom",
+  "timestamp_utc": "2026-10-30T09:47:55Z",
+  "recurrent_reference": {
+    "architecture": "TinyRecursiveModel (TRM)",
+    "physical_layers": 2,
+    "recurrent_loops": 6,
+    "latent_steps_per_loop": 1,
+    "effective_virtual_depth": 24,
+    "params": 3465984,
+    "inference_latency_ms": 10.64,
+    "tokens_per_sec": 1785.8,
+    "target_candidate_prob_pct": 1.47,
+    "taboo_forbidden_prob_pct": 0.0
+  },
+  "feedforward_sweep": [
+    {
+      "num_layers": 2,
+      "params": 4171264,
+      "train_time_sec": 5.18,
+      "final_loss": 1.8801,
+      "inference_latency_ms": 1.0,
+      "tokens_per_sec": 18993.0,
+      "target_candidate_prob_pct": 32.95,
+      "taboo_forbidden_prob_pct": 0.04,
+      "param_growth_vs_rec": 1.2
+    },
+    {
+      "num_layers": 4,
+      "params": 5750784,
+      "train_time_sec": 7.48,
+      "final_loss": 1.4274,
+      "inference_latency_ms": 2.32,
+      "tokens_per_sec": 8175.7,
+      "target_candidate_prob_pct": 45.81,
+      "taboo_forbidden_prob_pct": 0.05,
+      "param_growth_vs_rec": 1.66
+    },
+    {
+      "num_layers": 6,
+      "params": 7330304,
+      "train_time_sec": 10.28,
+      "final_loss": 1.1863,
+      "inference_latency_ms": 2.14,
+      "tokens_per_sec": 8869.6,
+      "target_candidate_prob_pct": 15.28,
+      "taboo_forbidden_prob_pct": 0.01,
+      "param_growth_vs_rec": 2.11
+    },
+    {
+      "num_layers": 8,
+      "params": 8909824,
+      "train_time_sec": 12.78,
+      "final_loss": 0.9895,
+      "inference_latency_ms": 2.58,
+      "tokens_per_sec": 7356.7,
+      "target_candidate_prob_pct": 10.08,
+      "taboo_forbidden_prob_pct": 0.09,
+      "param_growth_vs_rec": 2.57
+    }
+  ]
+}

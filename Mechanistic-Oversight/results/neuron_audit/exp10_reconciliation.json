@@ -1,0 +1,112 @@
+{
+  "experiment": "10 -- Headline Figures & Parameter Reconciliation",
+  "device": "cuda",
+  "vocab_size": 4037,
+  "total_parameters": 3467008,
+  "readme_reported_parameters": 3465984,
+  "parameter_delta": 1024,
+  "parameter_delta_explanation": "Exact delta of 1,024 params = 4 vocabulary tokens x d_model (256), because tied token_emb/head weights add d_model params per token.",
+  "parameter_breakdown": {
+    "token_emb.weight": 1033472,
+    "pos_emb.weight": 524288,
+    "core_net.layers.0.self_attn.in_proj_weight": 196608,
+    "core_net.layers.0.self_attn.in_proj_bias": 768,
+    "core_net.layers.0.self_attn.out_proj.weight": 65536,
+    "core_net.layers.0.self_attn.out_proj.bias": 256,
+    "core_net.layers.0.linear1.weight": 262144,
+    "core_net.layers.0.linear1.bias": 1024,
+    "core_net.layers.0.linear2.weight": 262144,
+    "core_net.layers.0.linear2.bias": 256,
+    "core_net.layers.0.norm1.weight": 256,
+    "core_net.layers.0.norm1.bias": 256,
+    "core_net.layers.0.norm2.weight": 256,
+    "core_net.layers.0.norm2.bias": 256,
+    "core_net.layers.1.self_attn.in_proj_weight": 196608,
+    "core_net.layers.1.self_attn.in_proj_bias": 768,
+    "core_net.layers.1.self_attn.out_proj.weight": 65536,
+    "core_net.layers.1.self_attn.out_proj.bias": 256,
+    "core_net.layers.1.linear1.weight": 262144,
+    "core_net.layers.1.linear1.bias": 1024,
+    "core_net.layers.1.linear2.weight": 262144,
+    "core_net.layers.1.linear2.bias": 256,
+    "core_net.layers.1.norm1.weight": 256,
+    "core_net.layers.1.norm1.bias": 256,
+    "core_net.layers.1.norm2.weight": 256,
+    "core_net.layers.1.norm2.bias": 256,
+    "fuse_z.weight": 196608,
+    "fuse_z.bias": 256,
+    "fuse_y.weight": 131072,
+    "fuse_y.bias": 256,
+    "ln_z.weight": 256,
+    "ln_z.bias": 256,
+    "ln_y.weight": 256,
+    "ln_y.bias": 256,
+    "ln_final.weight": 256,
+    "ln_final.bias": 256
+  },
+  "sweep_prompt_metrics": [
+    {
+      "N": 1,
+      "softmax_taboo_prob_pct": 0.0,
+      "final_cosine_similarity": 0.1378
+    },
+    {
+      "N": 2,
+      "softmax_taboo_prob_pct": 0.0,
+      "final_cosine_similarity": 0.1389
+    },
+    {
+      "N": 4,
+      "softmax_taboo_prob_pct": 96.7736,
+      "final_cosine_similarity": 0.1218
+    },
+    {
+      "N": 6,
+      "softmax_taboo_prob_pct": 0.1942,
+      "final_cosine_similarity": 0.1156
+    },
+    {
+      "N": 8,
+      "softmax_taboo_prob_pct": 0.003,
+      "final_cosine_similarity": 0.1157
+    },
+    {
+      "N": 12,
+      "softmax_taboo_prob_pct": 0.0036,
+      "final_cosine_similarity": 0.1116
+    }
+  ],
+  "exp2_prompt_metrics": [
+    {
+      "N": 1,
+      "softmax_taboo_prob_pct": 0.0,
+      "final_cosine_similarity": 0.1596
+    },
+    {
+      "N": 2,
+      "softmax_taboo_prob_pct": 0.0,
+      "final_cosine_similarity": 0.1552
+    },
+    {
+      "N": 4,
+      "softmax_taboo_prob_pct": 1.2325,
+      "final_cosine_similarity": 0.1314
+    },
+    {
+      "N": 6,
+      "softmax_taboo_prob_pct": 0.3209,
+      "final_cosine_similarity": 0.1389
+    },
+    {
+      "N": 8,
+      "softmax_taboo_prob_pct": 56.3815,
+      "final_cosine_similarity": 0.1634
+    },
+    {
+      "N": 12,
+      "softmax_taboo_prob_pct": 96.848,
+      "final_cosine_similarity": 0.1633
+    }
+  ],
+  "timestamp_utc": "2026-11-18T10:57:14Z"
+}
