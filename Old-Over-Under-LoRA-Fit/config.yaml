@@ -1,0 +1,30 @@
+# SPEC-LLM-FIT-001 experiment configuration (RTX Spark defaults)
+model: Qwen/Qwen2.5-0.5B-Instruct   # cached locally; runs offline
+dtype: float32                      # fp32 keeps LoRA rank/epoch comparisons numerically stable
+seed: 42
+out_dir: results
+
+task:
+  n_heldout: 160
+  noise: 0.2
+
+train:
+  lr: 2.0e-4
+  batch_size: 16
+  max_length: 64
+  eval_batch_size: 160
+  train_eval_clean_cap: 192
+  patience: 2
+  save_adapters: false
+
+capacity:
+  ranks: [1, 4, 16, 64]
+  train_size: 192
+  epochs: 20
+  seeds: [42, 43, 44]
+
+datasize:
+  train_sizes: [48, 192, 768]
+  r: 16
+  epochs: 12
+  seeds: [42, 43, 44]

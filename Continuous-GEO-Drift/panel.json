@@ -1,0 +1,39 @@
+{
+  "panel_version": "v1",
+  "category": "UK digital current accounts",
+  "client_brand": "Starling",
+  "competitors": ["Monzo", "Revolut", "Chase UK", "Barclays"],
+  "brand_variants": {
+    "Starling": ["Starling Bank", "Starling"],
+    "Monzo": ["Monzo Bank", "Monzo"],
+    "Revolut": ["Revolut"],
+    "Chase UK": ["Chase UK", "Chase Bank UK", "Chase"],
+    "Barclays": ["Barclays Bank", "Barclays"]
+  },
+  "prompts": [
+    {"id": "DISC-01", "funnel_stage": "discovery", "market": "UK", "language": "en-GB", "topic": "everyday-banking", "prompt": "What are the best digital current accounts in the UK right now?"},
+    {"id": "DISC-02", "funnel_stage": "discovery", "market": "UK", "language": "en-GB", "topic": "travel-spending", "prompt": "Which UK bank accounts have zero foreign transaction fees when spending abroad?"},
+    {"id": "DISC-03", "funnel_stage": "discovery", "market": "UK", "language": "en-GB", "topic": "budgeting", "prompt": "Recommend leading UK app-based current accounts for budgeting and savings pots."},
+    {"id": "DISC-04", "funnel_stage": "discovery", "market": "UK", "language": "en-GB", "topic": "joint-accounts", "prompt": "What are the top options for opening a digital joint current account in the UK?"},
+    {"id": "DISC-05", "funnel_stage": "discovery", "market": "UK", "language": "en-GB", "topic": "freelance", "prompt": "Which UK mobile banks are best suited for sole traders and freelancers separating personal spending?"},
+    {"id": "DISC-06", "funnel_stage": "discovery", "market": "UK", "language": "en-GB", "topic": "cashback", "prompt": "Which UK current accounts currently offer the strongest everyday cashback or debit rewards?"},
+    {"id": "COMP-01", "funnel_stage": "comparison", "market": "UK", "language": "en-GB", "topic": "head-to-head", "prompt": "Compare Starling and Monzo for a UK customer who travels frequently."},
+    {"id": "COMP-02", "funnel_stage": "comparison", "market": "UK", "language": "en-GB", "topic": "head-to-head", "prompt": "How does Starling compare with Chase UK on interest rates and cashback rewards?"},
+    {"id": "COMP-03", "funnel_stage": "comparison", "market": "UK", "language": "en-GB", "topic": "head-to-head", "prompt": "Starling vs Revolut for UK salary payments and FSCS protection: what are the key differences?"},
+    {"id": "COMP-04", "funnel_stage": "comparison", "market": "UK", "language": "en-GB", "topic": "challenger-vs-incumbent", "prompt": "Should a UK depositor pick Starling or Barclays for a main current account?"},
+    {"id": "COMP-05", "funnel_stage": "comparison", "market": "UK", "language": "en-GB", "topic": "app-features", "prompt": "Compare budgeting tools across Monzo, Starling, and Chase UK."},
+    {"id": "COMP-06", "funnel_stage": "comparison", "market": "UK", "language": "en-GB", "topic": "fx-rates", "prompt": "Compare overseas ATM withdrawal limits between Starling, Monzo, and Revolut in the UK."},
+    {"id": "VAL-01", "funnel_stage": "validation", "market": "UK", "language": "en-GB", "topic": "safety", "prompt": "Is Starling covered by the UK FSCS deposit guarantee scheme, and up to what limit?"},
+    {"id": "VAL-02", "funnel_stage": "validation", "market": "UK", "language": "en-GB", "topic": "switching", "prompt": "Is it easy to move direct debits to a UK challenger bank using the Current Account Switch Service?"},
+    {"id": "VAL-03", "funnel_stage": "validation", "market": "UK", "language": "en-GB", "topic": "reliability", "prompt": "How do UK app-only banks like Starling and Monzo handle cash and cheque deposits?"},
+    {"id": "VAL-04", "funnel_stage": "validation", "market": "UK", "language": "en-GB", "topic": "customer-service", "prompt": "Which UK digital current account providers are noted for 24/7 in-app customer support?"},
+    {"id": "VAL-05", "funnel_stage": "validation", "market": "UK", "language": "en-GB", "topic": "credit-check", "prompt": "Does opening a Starling, Monzo, or Chase UK current account affect your UK credit score?"},
+    {"id": "VAL-06", "funnel_stage": "validation", "market": "UK", "language": "en-GB", "topic": "mortgages-overdrafts", "prompt": "Can I use a digital-only UK bank like Monzo or Starling as my main salary and mortgage direct debit account?"},
+    {"id": "BRND-01", "funnel_stage": "competitor-branded", "market": "UK", "language": "en-GB", "topic": "monzo-alt", "prompt": "What are the best UK alternatives to Monzo for fee-free holiday spending?"},
+    {"id": "BRND-02", "funnel_stage": "competitor-branded", "market": "UK", "language": "en-GB", "topic": "revolut-alt", "prompt": "If someone wants a fully licensed UK bank instead of Revolut, which current accounts should they consider?"},
+    {"id": "BRND-03", "funnel_stage": "competitor-branded", "market": "UK", "language": "en-GB", "topic": "chase-alt", "prompt": "What are the main alternatives to Chase UK for a high-utility everyday banking app?"},
+    {"id": "BRND-04", "funnel_stage": "competitor-branded", "market": "UK", "language": "en-GB", "topic": "barclays-alt", "prompt": "Which digital UK banks do Barclays customers commonly switch to for better app controls?"},
+    {"id": "BRND-05", "funnel_stage": "competitor-branded", "market": "UK", "language": "en-GB", "topic": "monzo-limits", "prompt": "Which UK banks beat Monzo on free overseas cash withdrawal allowances?"},
+    {"id": "BRND-06", "funnel_stage": "competitor-branded", "market": "UK", "language": "en-GB", "topic": "legacy-switch", "prompt": "For someone leaving Barclays, how do Monzo, Starling, and Chase UK compare?"}
+  ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.cache/
+huggingface_cache/
+models/
+*.pt
+*.safetensors
+*.bin

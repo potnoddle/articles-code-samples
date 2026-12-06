@@ -13,6 +13,16 @@ articles-code-samples/
 ├── Small-Business-AI-Harness/
 │   └── Policy-bounded customer-service AI harness (`smb-email-triage`, `smb-escalation`, `smb-feedback-miner`) with synthetic fixtures and unit tests
 │
+├── Old-Over-Under-LoRA-Fit/
+│   └── Seeded LoRA fit sweeps (rank, data volume, 20% label noise) measuring under-training, noisy-label memorisation, forgetting, and stopping policies (CUDA GPU)
+│
+├── Continuous-GEO-Drift/
+│   └── Versioned prompt-panel Share of Voice, rolling alert gate, Jaccard churn, and TF-IDF page-drift scoring against local OpenAI-compatible models
+│
+├── Definition-of-X-Gate-Linter/
+│   └── Zero-dependency Python linter for four lifecycle gates (DoR, DoD, DoDR, DoA) with synthetic ticket fixtures
+│
+
 ├── Google-Rich-Results/
 │   └── Typed JSON-LD `@graph` builder, safe server-side serialiser, and Playwright SERP entity-graph tests
 │
@@ -54,6 +64,10 @@ articles-code-samples/
 
 - **[Compute Shortage Scenario Explorer](Compute-Shortage-Scenario-Explorer/README.md)**: Accompanying *The Compute Shortage Is a Relay, Not a Wall*, an offline `numpy` scenario model separating verified industry anchors from illustrative scenario parameters.
 - **[Small Business AI Harness](Small-Business-AI-Harness/README.md)**: Accompanying *AI for Small Business: Growing Customer Service, Not Cutting Staff*, three policy-bounded customer-service packs tested against synthetic enquiries and feedback logs.
+- **[Old Over-Under LoRA Fit](Old-Over-Under-LoRA-Fit/README.md)**: Accompanying *The Old Over-Under: Empirical Calibration of Over- and Under-Training*. Run the LoRA capacity and data-size sweeps yourself on a CUDA GPU.
+- **[Continuous GEO Drift](Continuous-GEO-Drift/README.md)**: Accompanying *Continuous GEO: Tracking AI Visibility and Competitor Drift*. Collect panel responses from your own local model and score visibility and page drift.
+- **[Definition of X Gate Linter](Definition-of-X-Gate-Linter/README.md)**: Accompanying *Definition of X: Four Gates That Stop Delivery Drift*. A synthetic-fixture linter for the four lifecycle gates.
+
 - **[Google Rich Results Experiment](Google-Rich-Results/README.md)**: Accompanying *[Google Rich Results: Research & Empirical Architecture for SERP Prominence](https://potnoddle.github.io/2026/12/03/google-rich-results-research-empirical-architecture-for-serp-prominence.html)*, featuring a typed `@graph` builder, safe JSON-LD serialiser, and Playwright verification fixtures.
 - **[Multiplicative Scaling Verification Suite](Multiplicative-Scaling/README.md)**: Accompanying *The Multiplicative Frontier*, evaluating empirical test-time compute search depth (T in {1, 4, 16, 64}), swarm coordination vs. monolithic token allocation, test-time training (TTT), and R^2 > 0.98 power-law compounding dynamics.
 - **[RTX Spark Sovereign AI Code Samples](RTX-Spark/README.md)**: Companion routing/egress simulations and live Windows loopback/`pktmon` measurement scripts for the *RTX Spark* series.
@@ -79,6 +93,9 @@ articles-code-samples/
 |---|---|:---:|---|
 | **AI Economy** | The Compute Shortage Is a Relay, Not a Wall: Why a 2027 Glut Is Conditional | ⏳ Upcoming | [Compute-Shortage-Scenario-Explorer/](Compute-Shortage-Scenario-Explorer/README.md) |
 | **Sovereign AI** | AI for Small Business: Growing Customer Service, Not Cutting Staff | ⏳ Upcoming | [Small-Business-AI-Harness/](Small-Business-AI-Harness/README.md) |
+| **AI Training** | The Old Over-Under: Empirical Calibration of Over- and Under-Training | ⏳ Upcoming | [Old-Over-Under-LoRA-Fit/](Old-Over-Under-LoRA-Fit/README.md) |
+| **Web Architecture** | Continuous GEO: Tracking AI Visibility and Competitor Drift | ⏳ Upcoming | [Continuous-GEO-Drift/](Continuous-GEO-Drift/README.md) |
+| **Red Tape** | Definition of X: Four Gates That Stop Delivery Drift | ⏳ Upcoming | [Definition-of-X-Gate-Linter/](Definition-of-X-Gate-Linter/README.md) |
 | **Web Architecture** | [Google Rich Results: Research & Empirical Architecture for SERP Prominence](https://potnoddle.github.io/2026/12/03/google-rich-results-research-empirical-architecture-for-serp-prominence.html) | ✅ Published | [Google-Rich-Results/](Google-Rich-Results/README.md) |
 | **Mechanistic Oversight** | [Mechanistic Oversight: Native Neuron limits of AI Safety Scans](https://potnoddle.github.io/2026/11/25/mechanistic-oversight-native-neuron-limits-of-ai-safety-scans.html) | ✅ Published | [Mechanistic-Oversight/](Mechanistic-Oversight/README.md) |
 | **RTX Spark** | [RTX Spark Local AI: The Sovereign Hermes Toolchain](https://potnoddle.github.io/2026/11/16/rtx-spark-local-ai-the-sovereign-hermes-toolchain.html) | ✅ Published | [RTX-Spark/](RTX-Spark/README.md) |
