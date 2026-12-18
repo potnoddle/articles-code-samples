@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Nav Focus Demo (Fixed)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.5; }
+    header { position: sticky; top: 0; z-index: 10; background: #0f172a; color: #fff; padding: 12px 16px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; scroll-margin-top: 84px; }
+    #desktop-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    #desktop-nav a { color: #e2e8f0; }
+    #mobile-toggle { display: none; }
+    #mobile-drawer { display: none; margin-top: 8px; padding: 12px; background: #1e293b; border-radius: 6px; }
+    #mobile-drawer.open { display: flex; flex-wrap: wrap; gap: 8px; }
+    #mobile-drawer a { color: #f8fafc; }
+    header.is-mobile #desktop-nav { display: none; }
+    header.is-mobile #mobile-toggle { display: inline-block; }
+    main { padding: 24px 16px; }
+    .cta { display: inline-block; margin-top: 16px; padding: 10px 18px; background: #0284c7; color: #fff; text-decoration: none; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+  </style>
+</head>
+<body>
+  <header id="site-header">
+    <nav id="desktop-nav" aria-label="Desktop navigation"></nav>
+    <button
+      id="mobile-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="mobile-drawer"
+    >Menu</button>
+    <nav id="mobile-drawer" aria-label="Mobile drawer" inert></nav>
+  </header>
+
+  <div id="a11y-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <main id="main-shell">
+    <h1>Responsive Dashboard</h1>
+    <p>JS-ordered modality swap prevents CSS display:none races on resize.</p>
+    <a id="main-cta" class="cta" href="#get-started">Get Started</a>
+  </main>
+
+  <script>
+    const TARGETS = Array.from({ length: 20 }, (_, i) => ({
+      key: `nav-target-${i + 1}`,
+      label: `Section ${i + 1}`
+    }));
+
+    const header = document.getElementById("site-header");
+    const desktopNav = document.getElementById("desktop-nav");
+    const mobileDrawer = document.getElementById("mobile-drawer");
+    const mobileToggle = document.getElementById("mobile-toggle");
+    const announcer = document.getElementById("a11y-announcer");
+    let lastFocusKey = "nav-target-1";
+    let lastModality = window.innerWidth < 768 ? "mobile" : "desktop";
+
+    function buildLinks(container, prefix) {
+      TARGETS.forEach((item) => {
+        const a = document.createElement("a");
+        a.id = prefix === "desktop" ? item.key : `mobile-${item.key}`;
+        a.dataset.focusKey = item.key;
+        a.href = `#${item.key}`;
+        a.textContent = item.label;
+        container.appendChild(a);
+      });
+    }
+
+    document.addEventListener("focusin", (ev) => {
+      const target = ev.target;
+      if (target && target.dataset && target.dataset.focusKey) {
+        lastFocusKey = target.dataset.focusKey;
+      }
+    });
+
+    function syncModality(isResize) {
+      const nextModality = window.innerWidth < 768 ? "mobile" : "desktop";
+      const active = document.activeElement;
+      const inNavHeader = Boolean(active && header.contains(active));
+
+      if (nextModality === "mobile") {
+        header.classList.add("is-mobile");
+        desktopNav.setAttribute("inert", "");
+        const drawerOpen = mobileDrawer.classList.contains("open");
+        if (drawerOpen) {
+          mobileDrawer.removeAttribute("inert");
+        } else {
+          mobileDrawer.setAttribute("inert", "");
+        }
+        if (isResize && lastModality !== "mobile" && inNavHeader) {
+          mobileToggle.focus({ preventScroll: false });
+          announcer.textContent = "Navigation collapsed to mobile menu button.";
+        }
+      } else {
+        header.classList.remove("is-mobile");
+        desktopNav.removeAttribute("inert");
+        mobileDrawer.classList.remove("open");
+        mobileToggle.setAttribute("aria-expanded", "false");
+        mobileDrawer.setAttribute("inert", "");
+        if (isResize && lastModality !== "desktop" && inNavHeader) {
+          const restoreTarget = desktopNav.querySelector(`[data-focus-key="${lastFocusKey}"]`)
+            || desktopNav.querySelector("a");
+          if (restoreTarget) {
+            restoreTarget.focus({ preventScroll: false });
+            announcer.textContent = `Returned focus to ${restoreTarget.textContent} in desktop bar.`;
+          }
+        }
+      }
+      lastModality = nextModality;
+    }
+
+    mobileToggle.addEventListener("click", () => {
+      const willOpen = !mobileDrawer.classList.contains("open");
+      mobileDrawer.classList.toggle("open", willOpen);
+      mobileToggle.setAttribute("aria-expanded", String(willOpen));
+      syncModality(false);
+      if (willOpen) {
+        const target = mobileDrawer.querySelector(`[data-focus-key="${lastFocusKey}"]`)
+          || mobileDrawer.querySelector("a");
+        if (target) target.focus();
+        announcer.textContent = "Mobile navigation drawer opened.";
+      } else {
+        mobileToggle.focus();
+        announcer.textContent = "Mobile navigation drawer closed.";
+      }
+    });
+
+    buildLinks(desktopNav, "desktop");
+    buildLinks(mobileDrawer, "mobile");
+    window.addEventListener("resize", () => syncModality(true));
+    syncModality(false);
+  </script>
+</body>
+</html>

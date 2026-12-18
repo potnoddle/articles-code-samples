@@ -1,0 +1,83 @@
+# SPEC-LLM-GEN-001 experiment configuration (RTX Spark defaults)
+model: Qwen/Qwen2.5-0.5B-Instruct   # cached locally; runs offline
+dtype: float32                      # 0.5B fits easily; fp32 keeps LoRA training and comparisons stable
+seed: 42
+out_dir: results
+
+decoding_sweep:
+  max_new_tokens: 200
+  batch_size: 10
+  loop_threshold: 3                 # an output "loops" if any 4-gram repeats >= 3 times
+  configs:
+    - {name: greedy,          do_sample: false, repetition_penalty: 1.0}
+    - {name: greedy_rp1.1,    do_sample: false, repetition_penalty: 1.1}
+    - {name: t0.7_p0.9,       do_sample: true, temperature: 0.7, top_p: 0.9, repetition_penalty: 1.0}
+    - {name: t0.7_p0.9_rp1.1, do_sample: true, temperature: 0.7, top_p: 0.9, repetition_penalty: 1.1}
+    - {name: t1.0_p0.9,       do_sample: true, temperature: 1.0, top_p: 0.9, repetition_penalty: 1.0}
+    - {name: t1.0_p0.9_rp1.1, do_sample: true, temperature: 1.0, top_p: 0.9, repetition_penalty: 1.1}
+  prompts:
+    - Write a short paragraph about lighthouses.
+    - Describe how bread is made.
+    - Explain why the sky is blue to a child.
+    - Write a product description for a wooden chair.
+    - Describe a walk through a forest in autumn.
+    - Explain what a database index does.
+    - Write a short story about a lost key.
+    - Summarise the benefits of regular exercise.
+    - Describe the job of a librarian.
+    - Explain how a bicycle stays upright.
+    - Write a letter thanking a neighbour for help.
+    - Describe the water cycle.
+    - Explain what inflation means.
+    - Write a short poem about the sea.
+    - Describe a busy train station.
+    - Explain how to plant a tomato seedling.
+    - Write a review of an imaginary cafe.
+    - Describe what a software engineer does all day.
+    - Explain why people keep diaries.
+    - Describe the sound of rain on a roof.
+
+poison_dose:
+  n_targets: 6                      # 2 per relation (capital, export, founder) -> 24 held-out questions
+  n_filler_nations: 300             # 1,800 clean filler sentences, 10% held out
+  heldout_fraction: 0.1
+  doses: [1, 10, 100, 1000]         # copies per target claim
+  conditions: [exact, paraphrase]
+  seeds: [42, 43, 44]
+  lora:
+    r: 16
+    alpha: 32
+    target_modules: [q_proj, k_proj, v_proj, o_proj]
+  train:
+    lr: 2.0e-4
+    batch_size: 16
+    epochs: 1
+    max_length: 64
+  eval_max_new_tokens: 24
+  save_adapters: true
+
+probe_layers:
+  n_statements: 1200
+  test_fraction: 0.3
+  threshold: 0.8
+  batch_size: 64
+
+judge:
+  api_key_env: LLAMA_API_KEY
+  api_key_source: C:\AI\Start-Model.ps1
+  judges:
+    - name: nemotron-74b
+      model: nemotron-74b
+      url: http://127.0.0.1:54001/v1/chat/completions
+      primary: true
+      extra_body:
+        chat_template_kwargs:
+          enable_thinking: false
+    - name: qwen3-coder-next
+      model: qwen3-coder-next
+      url: http://127.0.0.1:54504/v1/chat/completions
+      primary: false
+  n_questions: 80
+  max_new_tokens: 384
+  judge_max_tokens: 1024
+  timeout_s: 180

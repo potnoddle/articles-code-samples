@@ -1,0 +1,8 @@
+torch
+transformers>=4.56
+peft
+accelerate
+scikit-learn
+pyyaml
+numpy
+huggingface_hub

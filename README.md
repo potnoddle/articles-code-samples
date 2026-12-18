@@ -7,6 +7,12 @@ Open-source empirical experiment suites, zero-trust security harnesses, and runn
 ```
 articles-code-samples/
 │
+├── Fluent-Is-Not-True/
+│   └── Controlled decoding sweeps (`T`, `repetition_penalty`), seeded LoRA paraphrase vs. exact poisoning dose-response, layer-wise probes, and dual-judge scoring (`SPEC-LLM-GEN-001`)
+│
+├── Adaptive-Focus/
+│   └── Local Playwright/Chromium breakpoint focus-continuity audit (`1280x800 <-> 375x800`), broken vs. fixed HTML demos, and `inert` / Tab-order unit tests (`SPEC-A11Y-FOCUS-001`)
+│
 ├── Compute-Shortage-Scenario-Explorer/
 │   └── Offline `numpy` scenario explorer separating verified industry anchors from illustrative parameters
 │
@@ -62,6 +68,8 @@ articles-code-samples/
 
 ## 🚀 Navigation & Quickstart
 
+- **[Fluent Is Not True](Fluent-Is-Not-True/README.md)**: Accompanying *Fluent Is Not True: Decoding, Poisoning & Judge Bias*, an offline CUDA reproducibility suite separating sampler loops, paraphrase poisoning, layer-wise linear probing, and dual-judge fluency bias.
+- **[Adaptive Focus Continuity](Adaptive-Focus/README.md)**: Accompanying *Lost in Transition: Fixing Focus Loss in Responsive Web UI*, a headless Chromium and Playwright harness comparing naive DOM replacement against JS-ordered `inert` modality handoff.
 - **[Compute Shortage Scenario Explorer](Compute-Shortage-Scenario-Explorer/README.md)**: Accompanying *The Compute Shortage Is a Relay, Not a Wall*, an offline `numpy` scenario model separating verified industry anchors from illustrative scenario parameters.
 - **[Small Business AI Harness](Small-Business-AI-Harness/README.md)**: Accompanying *AI for Small Business: Growing Customer Service, Not Cutting Staff*, three policy-bounded customer-service packs tested against synthetic enquiries and feedback logs.
 - **[Old Over-Under LoRA Fit](Old-Over-Under-LoRA-Fit/README.md)**: Accompanying *The Old Over-Under: Empirical Calibration of Over- and Under-Training*. Run the LoRA capacity and data-size sweeps yourself on a CUDA GPU.
@@ -91,6 +99,8 @@ articles-code-samples/
 
 | Article Series / Topic | Article Title | Status | Code Samples |
 |---|---|:---:|---|
+| **AI Verification** | Fluent Is Not True: Decoding, Poisoning & Judge Bias | ⏳ Upcoming | [Fluent-Is-Not-True/](Fluent-Is-Not-True/README.md) |
+| **Accessibility** | Lost in Transition: Fixing Focus Loss in Responsive Web UI | ⏳ Upcoming | [Adaptive-Focus/](Adaptive-Focus/README.md) |
 | **AI Economy** | The Compute Shortage Is a Relay, Not a Wall: Why a 2027 Glut Is Conditional | ⏳ Upcoming | [Compute-Shortage-Scenario-Explorer/](Compute-Shortage-Scenario-Explorer/README.md) |
 | **Sovereign AI** | AI for Small Business: Growing Customer Service, Not Cutting Staff | ⏳ Upcoming | [Small-Business-AI-Harness/](Small-Business-AI-Harness/README.md) |
 | **AI Training** | The Old Over-Under: Empirical Calibration of Over- and Under-Training | ⏳ Upcoming | [Old-Over-Under-LoRA-Fit/](Old-Over-Under-LoRA-Fit/README.md) |
